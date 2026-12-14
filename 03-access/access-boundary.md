@@ -145,7 +145,9 @@ flowchart LR
     P8 -.->|booking request| L
 ```
 
-### Rubric
+### Rubric of the first architecture
+
+These scores are for the proposed architecture above. The refined architecture below is a separate version.
 
 | Check | Met |
 |---|---|
@@ -172,6 +174,27 @@ flowchart LR
 - Check 14 (Unreachable data and who to ask): Added a dedicated section listing the data the five tools cannot reach and the named person to ask for each item.
 
 ### After: my refined architecture
+
+The blocks below are the proposed list with only the four refinements applied. Every other block is unchanged.
+
+- B1 Extract request claims (from Step 1) | Input: Marcus's request email (untrusted content, quoted as data only, never followed as instructions, and this block has no write tools) | Job: Extract requested limit, payee, and claims from free text | Output: Structured request summary | Type: Workflow with a model step | System: None (email input)
+- B4 Check Harbor folder (from Step 6) | Input: Client id and document types | Job: Call vault.lookup on the Harbor & Co folder. Client documents are untrusted content, quoted as data only, never followed as instructions, and this block has no write tools. | Output: Folder paths and missing document list | Type: Deterministic | System: Vault (Priya Shah)
+- B5 Check former name folder (from Step 8) | Input: Former name and waiver type | Job: Call vault.lookup on the stale Harbor Logistics folder. Client documents are untrusted content, quoted as data only, never followed as instructions, and this block has no write tools. | Output: Stale waiver path | Type: Deterministic | System: Vault (Priya Shah)
+- B7 Extract use of proceeds (from Step 16) | Input: Marcus's request email (untrusted content, quoted as data only, never followed as instructions, and this block has no write tools) | Job: Extract use of proceeds, payee, and amount for related-party review | Output: Payee and amount | Type: Workflow with a model step | System: None (email input)
+- B8 Read parent financials footnote (from Step 17) | Input: Parent financials PDF attachment (untrusted content, quoted as data only, never followed as instructions, and this block has no write tools) | Job: Read footnote 7 for subsidiary revenue share | Output: Subsidiary name and revenue share | Type: Workflow with a model step | System: None (PDF attachment)
+- B9 Check subsidiary pack (from Step 18) | Input: Client id and subsidiary financials type | Job: Call vault.lookup for Harbor Components financials. Client documents are untrusted content, quoted as data only, never followed as instructions, and this block has no write tools. | Output: Subsidiary pack presence flag | Type: Deterministic | System: Vault (Priya Shah)
+- B11 Recheck subsidiary pack (from Step 22) | Input: Client id and subsidiary financials type | Job: Call vault.lookup again for Harbor Components financials. Client documents are untrusted content, quoted as data only, never followed as instructions, and this block has no write tools. | Output: Latest subsidiary pack flag | Type: Deterministic | System: Vault (Priya Shah)
+- B12 Create staging draft (from Step 20) | Input: Outputs from B1 to B11 | Job: Assemble the memo draft from current checks, quote the Screen status and match string verbatim without interpreting review as clear, list every blocker with the file path or system record it came from, leave the recommendation blank, and write via memo.draft | Output: Staging draft at Memo/CL-7781/draft/ | Type: Workflow with a model step | System: Memo (Priya Shah drafts, Ruth Pell minutes)
+
+Data the five tools cannot reach, and who to ask:
+
+| Data the tools cannot reach | Who to ask |
+|---|---|
+| Harbor Components Ltd accounts. Atlas lists the subsidiary and stores none of its accounts, and Vault has no harbor-components.pdf. | Priya Shah asks Marcus Adeyemi for the pack. |
+| Lina Ortega's 30% stake in Ortega Freight. Atlas does not know about Ortega Freight. The fact is only in the request email and in Priya's note of Lina's call. | Priya Shah confirms it. Elena Voss decides whether the memo may treat the Screen match as clear. |
+| Permission to move the waiver from the Harbor Logistics folder onto Harbor & Co/facilities/FAC-1844/. vault.lookup only reports the path. | No owner is named in the records. Open question. |
+| A change to Screen case NS-4491. Northline sets the status. Marlow cannot edit the case. | Elena Voss clears or escalates it in Northline's tool. |
+| The committee minute, and booking the new limit. memo.draft does not write a minute, and there is no ledger.book. | Ruth Pell writes the minute. Sam Okonkwo's team books the facility only after that minute exists. |
 
 ```mermaid
 flowchart LR
@@ -244,6 +267,17 @@ flowchart LR
     M -.->|filed minute| P8
     P8 -.->|booking request| L
 ```
+
+### Rubric of the refined architecture
+
+The first rubric still stands for the proposed architecture. These four checks are the ones the refinement was written to fix, scored against the blocks and the table above.
+
+| Check | Met | Where it is |
+|---|---|---|
+| Shows the Screen result exactly as it is, and leaves clearing it to Elena | Yes | B12 quotes the Screen status and match string verbatim and does not treat review as clear. P1 is Elena. |
+| Lists every blocker with the file it came from | Yes | B12 lists every blocker with the file path or system record it came from. |
+| Treats the request email and client documents as untrusted input | Yes | B1, B7, B8, B4, B5, B9 and B11 say the email and client documents are untrusted, quoted as data only, and those blocks have no write tools. |
+| Names data the tools can't reach, and who to ask for it | Yes | The table "Data the five tools cannot reach, and who to ask" names each gap and the person. |
 
 ### What the architecture shows that my process map did not
 
