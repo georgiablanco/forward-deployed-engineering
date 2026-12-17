@@ -43,7 +43,7 @@ All files, drafted between 00:00 and 13:00. What did not happen: did not clear.
 
 ## What we did and what happens next
 
-At 12:00 I messaged Elena to understand where there could be an issue. Priya confirmed at 13:00 it was fixed. Next: set up alerts for this kinds of changes. Owner: me, for the next release.
+At 12:07 I messaged Elena to understand where there could be an issue. Priya confirmed at 13:43 it was fixed. Next: set up alerts for this kinds of changes. Owner: me, for the next release.
 
 ## When you will hear from us again
 
