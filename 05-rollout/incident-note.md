@@ -6,7 +6,7 @@ From: the FDE on the Marlow pilot
 
 ## What happened, and when
 
-From 00:00 to 13:00 on go-live day, the system held all files because Elena didn't notify to update the pilot when something changed.
+From 00:00 to 13:00 on go-live day, the system held every file at Screen review because Northline moved the Screen feed to v3 at midnight on Sunday, and the pilot was still calling the old feed with no alert when it stopped answering.
 
 ### Timeline (Monday)
 
@@ -31,7 +31,7 @@ From 00:00 to 13:00 on go-live day, the system held all files because Elena didn
 
 ## What we first thought
 
-I think  communication on their end is failing.
+I first thought Sunday's update broke the Screen call, so I rolled it back at 10:50. Kestrel still timed out, which ruled the update out.
 
 ## Triage
 
