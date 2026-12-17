@@ -13,28 +13,28 @@ How Priya worked the file, 12 to 16 October 2026, in the order she did it. Sourc
 
 | Step | Who does it | System | What it changes | Accountable |
 |---|---|---|---|---|
-| 1. Opens Marcus's request email (Mon) | Priya | Mail | Nothing | Priya |
-| 2. Tells Dana "Straight increase." | Priya | Chat | Nothing in a record. It sets Dana's expectation. | Priya |
+| 1. Opens Marcus's request email, Monday | Priya | Mail | Nothing | Priya |
+| 2. Tells Dana: straight increase | Priya | Chat | Nothing in a record. It sets Dana's expectation. | Priya |
 | 3. Reads the client record: owner, last meeting note, former name row | Priya | Atlas | Nothing | Priya, as relationship owner |
 | 4. Re-reads the email, does not ask who the logistics company is | Priya | Mail | Nothing | Priya |
-| 5. Reads the covenant table: 2024 Q3 breach flag still open (Tue) | Priya | Ledger | Nothing. The flag only clears when a waiver is attached to FAC-1844 in the Harbor & Co folder. | Priya reads. Sam's team owns Ledger bookings. |
-| 6. Searches Vault for "Harbor & Co": agreement and parent financials, no waiver | Priya | Vault | Nothing | Priya |
+| 5. Reads the covenant table: 2024 Q3 breach flag still open, Tuesday | Priya | Ledger | Nothing. The flag only clears when a waiver is attached to FAC-1844 in the Harbor and Co folder. | Priya reads. Sam's team owns Ledger bookings. |
+| 6. Searches Vault for Harbor and Co: agreement and parent financials, no waiver | Priya | Vault | Nothing | Priya |
 | 7. Elena asks where the waiver is | Elena | Chat | Nothing | Elena, for returning a memo that breaks policy |
-| 8. Searches Vault for "Harbor Logistics": finds the 12 November 2024 waiver | Priya | Vault | Nothing | Priya |
-| 9. Points at "Move to…", does not click, says she is not sure she is allowed | Priya | Vault | Nothing. The letter stays in the wrong folder. | No owner named in the records. Open question. |
-| 10. Reads case NS-4491: status `review`, match "L. Ortega Trading" (Wed) | Priya | Screen | Nothing | Northline owns the decision. Elena clears. |
-| 11. Takes Lina's call: different Ortega, "note it and move on" | Priya, Lina | Phone | Nothing in a system | Elena owns the `review` |
-| 12. Types into her own notes: Lina owns 30% of Ortega Freight, and "Screen NS-4491: different Ortega per Lina. Noted," | Priya | Notes, "Harbor memo · draft points" | Her private draft points only | Priya |
+| 8. Searches Vault for Harbor Logistics: finds the 12 November 2024 waiver | Priya | Vault | Nothing | Priya |
+| 9. Points at Move to, does not click, says she is not sure she is allowed | Priya | Vault | Nothing. The letter stays in the wrong folder. | No owner named in the records. Open question. |
+| 10. Reads case NS-4491: status review, match L. Ortega Trading, Wednesday | Priya | Screen | Nothing | Northline owns the decision. Elena clears. |
+| 11. Takes Lina's call: different Ortega, note it and move on | Priya, Lina | Phone | Nothing in a system | Elena owns the review |
+| 12. Types into her own notes: Lina owns 30% of Ortega Freight, and Screen NS-4491: different Ortega per Lina. Noted | Priya | Notes, Harbor memo draft points | Her private draft points only | Priya |
 | 13. Asks Elena: OK to note that in the memo and move on? | Priya | Chat | Nothing | Priya asks. Elena decides. |
-| 14. Elena replies: "You do not clear reviews. I do. And I do it in Northline's tool, not in your memo." | Elena | Chat | Nothing. Status stays `review`. | Elena |
-| 15. Deletes the "Noted," line from her notes | Priya | Notes | Removes the unsupported line | Priya |
+| 14. Elena replies: You do not clear reviews. I do. And I do it in Northline's tool, not in your memo. | Elena | Chat | Nothing. Status stays review. | Elena |
+| 15. Deletes the Noted line from her notes | Priya | Notes | Removes the unsupported line | Priya |
 | 16. Reads the email properly: $600k of the increase to Ortega Freight. Unsure it belongs in the memo. | Priya | Mail | Nothing | Priya signs the memo. Related party disclosure is in credit policy item 3. |
-| 17. Opens the parent financials attachment, finds footnote 7: Harbor Components Ltd is 34% of revenue (Thu) | Priya | Mail attachment (PDF) | Nothing | Priya |
-| 18. Searches Vault for "Harbor Components": nothing | Priya | Vault | Nothing | Priya |
+| 17. Opens the parent financials attachment, finds footnote 7: Harbor Components Ltd is 34% of revenue, Thursday | Priya | Mail attachment, PDF | Nothing | Priya |
+| 18. Searches Vault for Harbor Components: nothing | Priya | Vault | Nothing | Priya |
 | 19. Emails Marcus for the subsidiary pack. No reply by 18:05. | Priya, Marcus | Mail | A request only | Priya to chase. Marcus to supply. |
-| 20. Copies last year's annual review into a staging draft (Fri). Risk section still says "The waiver is on file." | Priya | Memo | Creates a draft that carries stale text | Priya signs |
-| 21. Checks Screen again: still `review` | Priya | Screen | Nothing | Elena |
-| 22. Searches Vault for "Harbor Components" again: still nothing | Priya | Vault | Nothing | Priya |
+| 20. Copies last year's annual review into a staging draft, Friday. Risk section still says the waiver is on file. | Priya | Memo | Creates a draft that carries stale text | Priya signs |
+| 21. Checks Screen again: still review | Priya | Screen | Nothing | Elena |
+| 22. Searches Vault for Harbor Components again: still nothing | Priya | Vault | Nothing | Priya |
 | 23. Checks the calendar: committee Thursday 22 October, Harbor slot requested, not confirmed | Priya | Calendar | Nothing | Dana gives the slot, per Priya |
 | 24. Looks at the draft, about six hours in, expects a return from Elena | Priya | Memo | Nothing | Priya |
 
